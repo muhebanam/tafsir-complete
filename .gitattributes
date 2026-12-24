@@ -1,0 +1,9 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.json linguist-detectable=true
+*.epub binary
+*.chm binary
+*.rar binary
+*.zip binary

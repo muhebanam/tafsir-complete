@@ -1,0 +1,83 @@
+﻿folder,title,author,schema,json_files,other_files,json_bytes,other_bytes,surah_coverage,notes
+01_tabari,Tafsir al-Tabari,Ibn Jarir al-Tabari | ابن جرير الطبري,per-surah,114,1,61536821,15848656,114/114,
+02_ibn-katheer,تفسير ابن كثير,Ibn Kathir | ابن كثير,per-surah,114,0,20501354,0,114/114,
+03_qurtubi,Tafseer Al Qurtubi,Al-Qurtubi | القرطبي,per-surah,114,0,77738495,0,114/114,
+04_baghawi,Tafseer Al-Baghawi,Al-Baghawi | البغوي,per-surah,114,0,38412662,0,114/114,
+05_zad-almaseer,Tafsir Ibn Al-Jawzi,Ibn al-Jawzi | ابن الجوزي,per-surah,114,0,46370084,0,114/114,
+06_almawirdee,Tafsir Al-Mawardi,Al-Mawardi | الماوردي,per-surah,114,0,30869119,0,114/114,
+07_ibn-alqayyim,Tafsir Ibn Al-Qayyim,Ibn Qayyim al-Jawziyya | ابن قيم الجوزية,per-surah,114,0,29695956,0,114/114,
+09_samaani,تفسير السمعاني,أبو المظفر منصور بن محمد بن عبد الجبار المروزي السمعاني الشافعي,per-surah,113,0,8095096,0,113/114,missing surahs 18
+100_altabarsi,تفسير مجمع البيان في تفسير القرآن/ الطبرسي (ت 548 هـ),,flat-list,1,0,29316592,0,113/114,
+101_altusi,تفسير التبيان الجامع لعلوم القرآن/ الطوسي (ت 460 هـ),,flat-list,1,0,20380002,0,113/114,
+102_almizan,تفسير الميزان في تفسير القرآن/ الطبطبائي (ت 1401 هـ),,flat-list,1,0,46513128,0,113/114,
+103_hemyan-alzad,تفسير هميان الزاد إلى دار المعاد / اطفيش (ت 1332 هـ),,flat-list,1,0,23924238,0,113/114,
+10_makki,Tafsir Makhi,Makki ibn Abi Talib al-Qaysi | مكي بن أبي طالب القيسي,per-surah,114,0,60318404,0,114/114,
+11_mahasin-altaweel,Mahasin Al-Ta'wil Al-Qasimi,Jamal al-Din al-Qasimi | جمال الدين القاسمي,per-surah,114,0,34317231,0,114/114,
+12_althaalabi,Tafsir Al-Tha'alibi,Abd al-Rahman al-Tha'alibi | عبد الرحمن الثعالبي,per-surah,114,0,35103307,0,114/114,
+13_samarqandi,Tafsir Al-Samarqandi,Abu al-Layth al-Samarqandi | أبو الليث السمرقندي,per-surah,114,0,31023029,0,114/114,
+14_althalabi,Al-Kashf wal-Bayan (Al-Tha'labi),Al-Tha'labi,per-surah,114,0,102126429,0,114/114,
+15_fath-albayan,Fath Al-Bayan li Al-Qanuji,Siddiq Hasan Khan al-Qannuji | صديق حسن خان القنوجي,per-surah,114,0,15677148,0,114/114,
+16_fath-alqadeer,Fath Al-Qadir Al-Shawkani,Al-Shawkani | محمد بن علي الشوكاني,per-surah,114,0,178295303,0,114/114,
+17_altasheel,Tafsir Ibn Juzay,Ibn Juzay al-Kalbi | ابن جزي الكلبي,per-surah,114,0,9135918,0,114/114,
+18_alaloosi,Tafsir Al-Alusi,Shihab al-Din al-Alusi | شهاب الدين الألوسي,per-surah,114,0,56609533,0,114/114,
+19_alrazi,Tafsir Al-Razi,Fakhr al-Din al-Razi | فخر الدين الرازي,per-surah,114,0,95280707,0,114/114,
+20_adwaa-albayan,Adwa' Al-Bayan,Muhammad al-Amin al-Shinqiti | محمد الأمين الشنقيطي,per-surah,114,0,17191348,0,114/114,
+21_nathm-aldurar,Nazam Al-Durar Al-Biqa'i,Burhan al-Din al-Biqa'i | برهان الدين البقاعي,per-surah,114,0,27259901,0,114/114,
+22_ibn-aashoor,Tafsir al-Tahrir wa al-Tanwir,Muhammad al-Tahir Ibn Ashur | محمد الطاهر ابن عاشور,per-surah,114,0,79377443,0,114/114,
+23_ibn-atiyah,Al-Muharrar Al-Wajiz Ibn Atiyyah,Ibn Atiyyah al-Andalusi | ابن عطية الأندلسي,per-surah,114,0,64000956,0,114/114,
+25_ibn-adil,Al Lubab fi Ulum Al Kitab,Ibn 'Adil al-Hanbali | ابن عادل الحنبلي,per-surah,114,1,133592165,12729373,114/114,
+26_abu-alsuod,Tafsir Abi Al-Suaood,Abu al-Su'ud al-Imadi | أبو السعود العمادي,per-surah,114,0,16287249,0,114/114,
+27_kashaf,Al-Kashshaf Al-Zamakhshari,Al-Zamakhshari | الزمخشري,per-surah,114,0,28168195,0,114/114,
+28_muyassar,Tafsir Muyassar,King Fahd Glorious Quran Printing Complex | مجمع الملك فهد لطباعة المصحف الشريف,per-surah,114,0,2867656,0,114/114,
+29_mukhtasar,Arabic Al-Mukhtasar in interpreting the Noble Quran,Tafsir Center for Quranic Studies | مركز تفسير للدراسات القرآنية,per-surah,114,0,1976715,0,114/114,
+30_saadi,Tafsir As-Saadi,Abd al-Rahman al-Sa'di | عبد الرحمن بن ناصر السعدي,per-surah,114,0,38753267,0,114/114,
+31_aysar-altafasir_jazairi,Abu Bakr Jabir Al-Jazairi,Abu Bakr Jabir al-Jazairi | أبو بكر جابر الجزائري,per-surah,114,0,34923936,0,114/114,
+31b_aysar-altafasir_hawmad,أيسر التفاسير,أسعد محمود حومد,per-surah,114,0,6127634,0,114/114,
+33_ibn-uthaymeen,تفسير القرآن الكريم,محمد بن صالح بن محمد عثيمين المقبل الوهيبي التميمي,per-surah,32,0,4173890,0,32/114,"missing surahs 3-48,51,58-77,100-114"
+34_jalalayn,Tafsir Jalalayn,Jalal al-Din al-Mahalli and Jalal al-Din al-Suyuti,per-surah,114,0,2853919,0,114/114,
+35_iejee,Jamia Al-Bayan AlIji,Muhammad ibn Abd al-Rahman al-Iji | محمد بن عبد الرحمن الإيجي,per-surah,114,0,43134531,0,114/114,
+36_albaydawee,أنوار التنزيل وأسرار التأويل,ناصر الدين أبو سعيد عبد الله بن عمر بن محمد الشيرازي البيضاوي,per-surah,114,0,6890988,0,114/114,
+37_alnasafi,Tafsir Al-Nasafi,Abu al-Barakat al-Nasafi | أبو البركات النسفي,per-surah,114,0,7664192,0,114/114,
+39_zimneen,Tafsir Ibn Abi Zamanin,Ibn Abi Zamanin | ابن أبي زمنين,per-surah,114,0,3103432,0,114/114,
+41_aldur-almanthoor,Al-Durr Al-Manthur,Jalal al-Din al-Suyuti | جلال الدين السيوطي,per-surah,114,0,61003583,0,114/114,
+42_ibn-abi-hatim,42_ibn-abi-hatim,,flat-text-list,2435,0,21878661,0,114/114,
+43_muqatil,تفسير مقاتل بن سليمان,أبو الحسن مقاتل بن سليمان بن بشير الأزدي البلخى,per-surah,114,0,4219481,0,114/114,
+45_khazin,لباب التأويل في معاني التنزيل,أبو الحسن علاء الدين علي بن محمد بن إبراهيم بن عمر الشيحي,per-surah,114,0,16577515,0,114/114,
+48_alsiraj-almuneer,السراج المنير في الإعانة على معرفة بعض معاني كلام ربنا الحكيم الخبير,الشربيني,per-surah,114,0,12532270,0,114/114,
+50_naysaburi,غرائب القرآن ورغائب الفرقان,نظام الدين الحسن بن محمد بن حسين القمي النيسابوري,per-surah,114,0,15363505,0,114/114,
+55_almaraghi,تفسير المراغي,أحمد بن مصطفى المراغي,per-surah,114,0,14176710,0,114/114,
+56_wasit-tantawi,تفسير الوسيط لطنطاوي,Muhammad Sayyid Tantawi | محمد سيد طنطاوي,per-surah,114,0,18677252,0,114/114,
+57_zuhayli-muneer,التفسير المنير,وهبة بن مصطفى الزحيلي الدمشقي,per-surah,114,0,24097062,0,114/114,
+58_shaarawi,تفسير الشعراوي,الشعراوي,per-surah,61,0,28843294,0,61/114,"missing surahs 61-65,67-114"
+59_safwat-altafasir,صفوة التفاسير,محمد علي بن الشيخ جميل الصابوني الحلبي,per-surah,114,0,6360120,0,114/114,
+60_izz-ibn-abdissalam,تفسير العز بن عبد السلام,عز الدين عبد العزيز بن عبد السلام بن أبي القاسم بن الحسن السلمي الدمشقيّ,per-surah,114,0,2797419,0,114/114,
+62_abd-alrazzaq,تفسير تفسير عبد الرزاق الصنعاني مصور /همام الصنعاني (ت 211 هـ),,flat-list,1,0,2846016,0,110/114,
+63_mujahid,تفسير مجاهد,أبو الحجاج مجاهد بن جبر التابعي المكي القرشي المخزومي,per-surah,112,0,1235720,0,112/114,"missing surahs 1,109"
+64_yahya-ibn-salam,تفسير يحيى بن سلام,يحيى بن سلام بن أبي ثعلبة، التيمي بالولاء، من تيم ربيعة، البصري ثم الإفريقي القيرواني,per-surah,21,0,1906424,0,21/114,"missing surahs 1-15,22,38-114"
+65_sufyan-althawri,تفسير سفيان الثوري,عبد الله سفيان بن سعيد بن مسروق الثوري الكوفي,per-surah,49,0,249890,0,49/114,"missing surahs 1,44,47,53-114"
+66_ibn-almundhir,تفسير ابن المنذر,ابن المنذر,per-surah,3,0,1593824,0,3/114,"missing surahs 1,5-114"
+70_aljassas,أحكام القرآن,الجصاص,per-surah,80,0,4204555,0,80/114,"missing surahs 15,27,29,44,60,64,67,69,71-72,78-83,85-86,88-89,91-92,95-96,99-106,112,114"
+71_ibn-alarabi-ahkam,أحكام القرآن,ابن العربي,per-surah,101,0,6308968,0,101/114,"missing surahs 54,69,79,81-82,99-101,104-105,109,112,114"
+72_alkiya-alharrasi,أحكام القرآن للكيا الهراسي,علي بن محمد بن علي، أبو الحسن الطبري، الملقب بعماد الدين، المعروف بالكيا الهراسي الشافعي,per-surah,64,0,1809967,0,64/114,"missing surahs 1,27,32,39-40,44-45,64,67-73,75-86,88-92,95-106,108-112,114"
+73_altahawi-ahkam,أحكام القرآن - الطحاوي,,book-pages,1,0,2392652,0,n/a,
+74_alshafii-bayhaqi,أحكام القرآن,أحمد بن الحسين بن علي بن موسى الخُسْرَوْجِردي الخراساني، أبو بكر البيهقي,per-surah,43,0,1680767,0,43/114,"missing surahs 1,10,12,14,18-19,26-27,29,31-32,34-37,39-40,42-45,48,50-51,55-57,61,64,66-72,75,77-78,80-84,86-90,92-113"
+75_ibn-alfaras,أحكام القرآن,ابن الفرس,per-surah,83,0,3695134,0,83/114,"missing surahs 1,27,39,67,69,79-82,84-85,89,91-93,95-96,98,100-107,110-114"
+76_qushayri,تفسير لطائف الإشارات / القشيري (ت 465 هـ),,flat-list,1,0,7237857,0,113/114,
+77_ibn-ajiba,تفسير البحر المديد في تفسير القرآن المجيد/ ابن عجيبة (ت 1224 هـ),,flat-list,1,0,22050405,0,113/114,
+78_tustari,تفسير تفسير القرآن/ التستري (ت 283 هـ),,flat-list,1,0,1027730,0,109/114,
+79_sulami,تفسير حقائق التفسير/ السلمي (ت 412 هـ),,flat-list,1,0,3219280,0,105/114,
+80_ruzbihan,تفسير عرائس البيان في حقائق القرآن/ البقلي (ت 606 هـ),,flat-list,1,0,5423595,0,110/114,
+81_alzajjaj,معاني القرآن وإعرابه للزجاج,أبو إسحاق  إبراهيم بن السري بن سهل، الزجاج,per-surah,114,0,6396381,0,114/114,
+82_aldur-almasun,Al Dur Al Masun Lil Samin Al Halabi,Al-Samin al-Halabi | السمين الحلبي,per-surah,114,0,13650370,0,114/114,
+83_alfarra,معاني القرآن,أبو زكريا يحيى بن زياد بن عبد الله بن منظور الديلمي الفراء,per-surah,114,0,2520626,0,114/114,
+84_alakhfash,معاني القرآن,الأخفش,per-surah,107,0,843291,0,107/114,"missing surahs 86-87,93-94,98,102-103"
+85_alnahhas-irab,إعراب القرآن,أبو جعفر  أحمد بن محمد بن إسماعيل المصري النحوي,per-surah,114,0,5330823,0,114/114,
+86_alukbari,التبيان في إعراب القرآن,أبو البقاء محبّ الدين عبد الله بن الحسين بن عبد الله العكبريّ البغدادي,per-surah,114,0,7155866,0,114/114,
+88_abu-ubayda,مجاز القرآن,أبو عبيدة معمر بن المثنى التيمى البصري,per-surah,105,0,1485340,0,105/114,"missing surahs 60,64,94,98,101,105,108,110,113"
+89_alraghib-mufradat,المفردات في غريب القرآن - الراغب الأصفهاني,,book-pages,1,0,2274036,0,n/a,
+89_alraghib-tafsir,تفسير الراغب الأصفهاني,أبو القاسم الحسين بن محمد المعروف بالراغب الأصفهانى,per-surah,6,0,2795486,0,6/114,missing surahs 6-113
+90_ibn-qutayba-gharib,غريب القرآن,أبو محمد عبد الله بن مسلم بن قتيبة الدينَوَريّ,per-surah,112,0,929843,0,112/114,missing surahs 109-110
+94_alsawi,حاشية الصاوي على تفسير الجلالين,أحمد بن محمد الصّاوي المالكي الخلوتي,per-surah,114,0,7453680,0,114/114,
+basit,التَّفْسِيرُ الْبَسِيط,عَلِيُّ بْنُ أَحْمَدَ الْوَاحِدِيّ,book-entries,1,2,30942740,22232736,114/114,
+Quran_Dictionary,Al-Muyassar fi Al-Gharib,King Fahd Glorious Quran Printing Complex | مجمع الملك فهد لطباعة المصحف الشريف,per-surah,344,0,37770072,0,4 dictionaries,
+rida,التَّفْسِيرُ المَنَار,مُحَمَّدُ رَشِيدٌ الرِّضَا,book-entries,1,1,30802164,5348909,12/114,missing surahs 13-114
